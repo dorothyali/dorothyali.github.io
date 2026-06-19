@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dorothy Ali — Senior Test Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d1117;
+    --panel:#141a22;
+    --panel-2:#1a212b;
+    --ink:#e6edf3;
+    --muted:#8b98a8;
+    --dim:#5c6b7a;
+    --line:#26303c;
+    --accent:#58c4dd;
+    --accent-dim:#2d6b78;
+    --pass:#3fb950;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.65;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+
+  header{padding:96px 0 56px}
+  .status-line{
+    font-family:'JetBrains Mono',monospace;
+    font-size:13px;
+    color:var(--dim);
+    margin-bottom:28px;
+    letter-spacing:.02em;
+  }
+  .status-line .pass{color:var(--pass)}
+  .status-line .blink{
+    display:inline-block;width:8px;height:8px;border-radius:50%;
+    background:var(--pass);margin-right:8px;
+    box-shadow:0 0 8px var(--pass);
+    animation:pulse 2s infinite;
+  }
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  h1{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(2.2rem,6vw,3.2rem);
+    font-weight:700;
+    letter-spacing:-.02em;
+    line-height:1.05;
+  }
+  .role{
+    color:var(--accent);
+    font-family:'Space Grotesk',sans-serif;
+    font-size:1.15rem;
+    font-weight:500;
+    margin-top:10px;
+  }
+  .summary{
+    color:var(--muted);
+    margin-top:24px;
+    font-size:1.02rem;
+  }
+  .contact{
+    display:flex;flex-wrap:wrap;gap:18px;margin-top:28px;
+    font-size:.95rem;
+  }
+  .contact span{color:var(--dim)}
+
+  section{padding:0 0 56px}
+  h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:1rem;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    color:var(--dim);
+    padding-bottom:14px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:32px;
+  }
+
+  /* SKILLS (the grid layout you liked) */
+  .skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .skill-cell{background:var(--panel);padding:18px 20px}
+  .skill-cell h3{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;color:var(--dim);font-weight:500;
+    text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:7px}
+  .tag{
+    font-size:13px;
+    background:var(--panel-2);
+    border:1px solid var(--line);
+    color:var(--ink);
+    padding:4px 10px;border-radius:5px;
+    font-family:'JetBrains Mono',monospace;
+  }
+
+  .job{margin-bottom:36px}
+  .job-head{
+    display:flex;justify-content:space-between;align-items:baseline;
+    flex-wrap:wrap;gap:4px;
+  }
+  .job-title{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:1.15rem;font-weight:600;
+  }
+  .job-date{color:var(--dim);font-size:.9rem;white-space:nowrap}
+  .job-company{color:var(--muted);font-size:.95rem;margin-top:2px;margin-bottom:14px}
+  .project{margin-top:14px}
+  .project-name{color:var(--accent);font-size:.9rem;font-weight:500;margin-bottom:8px}
+  ul{list-style:none}
+  li{
+    color:var(--muted);font-size:.95rem;
+    padding-left:18px;position:relative;margin-bottom:6px;
+  }
+  li::before{content:"–";position:absolute;left:0;color:var(--dim)}
+
+  .edu .job-title{font-size:1.1rem}
+
+  footer{padding:40px 0 64px;border-top:1px solid var(--line);color:var(--dim);font-size:.85rem;font-family:'JetBrains Mono',monospace}
+
+  @media(max-width:600px){
+    .skill-grid{grid-template-columns:1fr}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="status-line"><span class="blink"></span>build: <span class="pass">passing</span> · quality engineering &amp; test leadership</div>
+    <h1>Dorothy Ali</h1>
+    <div class="role">Senior Test Professional</div>
+    <p class="summary">Results-driven test consultant with over a decade of experience across web, mobile, and cloud systems. I lead cross-functional teams, own end-to-end test strategy in Agile and DevOps environments, and embed quality as a culture through automation, performance engineering, and mentoring.</p>
+    <div class="contact">
+      <a href="mailto:dorothy.rs@gmail.com">dorothy.rs@gmail.com</a>
+      <span>Birmingham, UK</span>
+    </div>
+  </div>
+</header>
+
+<section class="skills">
+  <div class="wrap">
+    <h2>Skills &amp; Tooling</h2>
+    <div class="skill-grid">
+      <div class="skill-cell">
+        <h3>Test Disciplines</h3>
+        <div class="tags">
+          <span class="tag">Automation</span><span class="tag">Accessibility</span><span class="tag">Performance</span>
+          <span class="tag">App Testing</span><span class="tag">Exploratory</span><span class="tag">Contract Testing</span>
+          <span class="tag">API Automation</span>
+        </div>
+      </div>
+      <div class="skill-cell">
+        <h3>Languages</h3>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Python</span></div>
+      </div>
+      <div class="skill-cell">
+        <h3>Frameworks &amp; Tools</h3>
+        <div class="tags">
+          <span class="tag">Playwright</span><span class="tag">Cypress</span><span class="tag">Node.js</span>
+          <span class="tag">Appium</span><span class="tag">Mocha</span><span class="tag">WebDriver IO</span>
+        </div>
+      </div>
+      <div class="skill-cell">
+        <h3>Performance</h3>
+        <div class="tags"><span class="tag">JMeter</span><span class="tag">Taurus</span><span class="tag">Gatling</span></div>
+      </div>
+      <div class="skill-cell">
+        <h3>CI/CD</h3>
+        <div class="tags">
+          <span class="tag">GitLab</span><span class="tag">GitHub</span><span class="tag">Azure DevOps</span><span class="tag">Jenkins</span>
+        </div>
+      </div>
+      <div class="skill-cell">
+        <h3>Cloud</h3>
+        <div class="tags"><span class="tag">AWS</span><span class="tag">Azure</span></div>
+      </div>
+      <div class="skill-cell">
+        <h3>Approach &amp; Management</h3>
+        <div class="tags">
+          <span class="tag">BDD</span><span class="tag">ATDD</span><span class="tag">Agile</span><span class="tag">Kanban</span>
+          <span class="tag">JIRA</span><span class="tag">VersionOne</span><span class="tag">HP ALM</span>
+        </div>
+      </div>
+      <div class="skill-cell">
+        <h3>AI &amp; Automation</h3>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">Claude Code</span><span class="tag">ChatGPT</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Test Lead — Senior Consultant</div>
+        <div class="job-date">Jul 2025 — Present</div>
+      </div>
+      <div class="job-company">CGI, Birmingham</div>
+      <div class="project">
+        <div class="project-name">Online English Language Assessment Platform</div>
+        <ul>
+          <li>Own and deliver test strategy and test plans; responsible for defect triage and test completion reporting.</li>
+          <li>Oversee performance testing per release, analysing microservices and Lambda performance via Grafana AWS dashboards and Sumo Logic.</li>
+          <li>Use GitLab for CI/CD and JIRA for test and defect management.</li>
+          <li>Deliver performance reports and demos to business and technical stakeholders each release.</li>
+          <li>Leadership — promotion panel, interviews, mentoring, and training.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Test Manager — Consultant</div>
+        <div class="job-date">Jul 2021 — Jun 2025</div>
+      </div>
+      <div class="job-company">BJSS, Nottingham</div>
+      <div class="project">
+        <div class="project-name">University Online Learning Platform</div>
+        <ul>
+          <li>Delivered a cross-platform mobile automation framework with Appium, Node.js, and JavaScript, plus web automation with Cypress.</li>
+          <li>Facilitated requirement gathering with internal teams and third-party stakeholders.</li>
+          <li>Ran UAT, mob testing, and exploratory testing; supported production releases.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-name">Aircraft Engine Data Monitoring — Azure Virtual Desktops</div>
+        <ul>
+          <li>Test Manager for a solution built on Azure Virtual Desktops to monitor aircraft engine data.</li>
+          <li>Delivered Azure VMs for data scientists to manage data submitted by aircraft operators.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-name">Government Client — AWS Lorry Driving Licensing System</div>
+        <ul>
+          <li>Led QA for a serverless web app using AWS Lambda, API Gateway, and DynamoDB.</li>
+          <li>Built automated frameworks with Playwright, JavaScript, WebDriver IO, and Mocha; integrated into Jenkins CI/CD.</li>
+          <li>Ran SIT and performance testing with Gatling; performed accessibility and beta testing with end users.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Lead SDET</div>
+        <div class="job-date">Jan 2016 — Jul 2021</div>
+      </div>
+      <div class="job-company">Wipro Ltd, Nottingham</div>
+      <div class="project">
+        <div class="project-name">AWS Cloud Services Quality Engineering — FinTech</div>
+        <ul>
+          <li>Led two cross-functional teams of four testers each within an Agile feature team delivering AWS-hosted services.</li>
+          <li>Led the full STLC for onboarding a new credit card partner, managing all test phases.</li>
+          <li>Maintained ATDD suites in JavaScript with Cucumber, integrated into the Jenkins CI/CD pipeline.</li>
+          <li>Coached and mentored newly onboarded test engineers.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Software Quality Engineer</div>
+        <div class="job-date">Aug 2014 — Jan 2016</div>
+      </div>
+      <div class="job-company">Wipro Ltd, Bengaluru</div>
+      <div class="project">
+        <div class="project-name">On-Premises Acquisition Systems — Credit Card FinTech</div>
+        <ul>
+          <li>Defined and executed the QA strategy, including quality metrics and goals.</li>
+          <li>Designed and executed test automation for on-prem systems using Ruby with Cucumber.</li>
+          <li>Credit Checker product nominated for the UK Customer Satisfaction Award (2015) — represented the testing team at the ceremony.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">Project Engineer — Test Analyst</div>
+        <div class="job-date">May 2012 — Aug 2014</div>
+      </div>
+      <div class="job-company">Wipro Ltd, Chennai</div>
+      <div class="project">
+        <div class="project-name">Business Change Testing — On-Prem Systems (Waterfall)</div>
+        <ul>
+          <li>Created and maintained end-to-end test suites and regression packs for on-prem systems.</li>
+          <li>Produced detailed test plans and cases across the SDLC from system specs and business requirements.</li>
+          <li>Logged and managed requirements and defects using HP ALM.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="edu">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">MBA</div>
+        <div class="job-date">Jun 2026 — Present</div>
+      </div>
+      <div class="job-company">Warwick Business School</div>
+    </div>
+    <div class="job">
+      <div class="job-head">
+        <div class="job-title">B.Tech, Biotechnology</div>
+        <div class="job-date">Apr 2008 — Mar 2012</div>
+      </div>
+      <div class="job-company">Amity University, Uttar Pradesh, India</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">all tests passing · dorothyali.com · © 2026 Dorothy Ali</div>
+</footer>
+
+</body>
+</html>
